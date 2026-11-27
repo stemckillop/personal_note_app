@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">0 Notes Left</string>
+    <string name="permission_update_notes_label">Update notes</string>
+    <string name="permission_update_notes_description">Mark notes in 0 Note left behind as actioned when the linked task is completed.</string>
+</resources>
